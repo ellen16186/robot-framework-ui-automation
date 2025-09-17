@@ -1,0 +1,17 @@
+inventory_list: css=.inventory_list
+cart_link: css=a.shopping_cart_link
+cart_badge: css=.shopping_cart_badge
+sort_dropdown: css=[data-test="product-sort-container"]
+product_card: css=[data-test="inventory-item"]
+product_title_in_card: css=.inventory_item_name
+product_price_in_card: css=.inventory_item_price
+add_to_cart_button: xpath=//div[@data-test='inventory-item' and .//div[text()='{product_name}']]//button
+remove_button_in_cart: xpath=//div[@class='cart_item' and .//div[text()='{product_name}']]//button[contains(.,'Remove')]
+product_title_equals: xpath=//div[@class='inventory_item_name' and text()='{product_name}']
+first_name: id=first-name
+last_name: id=last-name
+postal_code: id=postal-code
+checkout_button: id=checkout
+continue_button: id=continue
+finish_button: id=finish
+thank_you_header: css=[data-test="complete-header"]

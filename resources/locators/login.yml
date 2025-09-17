@@ -1,0 +1,4 @@
+txtUserName: css=[data-test="username"]
+txtPassword: css=[data-test="password"]
+btnLogin: css=[data-test="login-button"]
+lblErrorMessage: css=.error-message-container
